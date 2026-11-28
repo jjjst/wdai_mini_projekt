@@ -24,3 +24,20 @@ function changeTheme() {
         themeButton.textContent ="Tryb ciemny";
     }
 }
+
+
+const posts = document.querySelectorAll('.post');
+
+posts.forEach((post) => {
+    const details = post.querySelector('.post-details');
+    const button = post.querySelector('.read-more');
+
+    button.addEventListener('click', () => {
+        details.classList.toggle('show-more');
+        if (details.classList.contains('show-more')) {
+            button.textContent = 'Zwiń';
+        } else {
+            button.textContent = 'Czytaj dalej...';
+        }
+    });
+});

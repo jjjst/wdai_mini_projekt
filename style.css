@@ -24,6 +24,19 @@ body.dark-theme {
     --post-color: #252235;
 }
 
+.post-details {
+    display: none;
+}
+
+.show-more {
+    display: block;
+}
+
+
+.read-more-btn {
+    margin-top: 0.3rem;
+}
+
 body {
     display: flex;
     flex-direction: column;
