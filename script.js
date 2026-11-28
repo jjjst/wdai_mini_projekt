@@ -37,11 +37,11 @@ posts.forEach((post) => {
     const button = post.querySelector('.read-more');
 
     button.addEventListener('click', () => {
-        details.classList.toggle('show-more');
-        if (details.classList.contains('show-more')) {
-            button.textContent = 'Zwiń';
-        } else {
+        details.classList.toggle('hidden');
+        if (details.classList.contains('hidden')) {
             button.textContent = 'Czytaj dalej...';
+        } else {
+            button.textContent = 'Zwiń';
         }
     });
 });
