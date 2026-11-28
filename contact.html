@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link href="style.css" rel="stylesheet">
-        <title>Blog Podróżniczy</title>
+        <title>Blog Podróżniczy - Kontakt</title>
     </head>
     <body>
         <header><a class="logo" href="index.html">Blog Podróżniczy</a></header>
@@ -16,7 +16,32 @@
             </ul>
         </nav>
         <main>
-            
+            <h1>Kontakt</h1>
+            <form>
+                <div class="form-group">
+                    <label for="name">Twoje imię: </label>
+                    <input type="text" name="name" id="name" required>
+                </div>
+                <div>
+                    <label for="email">Twój e-mail</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+                <div>
+                <label for="topic">Wybierz temat: </label>
+                    <select name="topic" id="topic">
+                        <option value="" disabled selected>--Wybierz temat--</option>
+                        <option value="question">Pytanie</option>
+                        <option value="suggestion">Sugestia następnej podróży</option>
+                        <option value="share">Podzielenie się swoją podróżą</option>
+                        <option value="other">Inny</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="message"> Twoja wiadomość: </label>
+                    <textarea name="message" id="message" required rows="5"></textarea>
+                </div>
+                <button type="submit">Wyślij</button>
+            </form>
 
         </main>
         <footer><p>Autor: </p></footer>
