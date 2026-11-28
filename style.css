@@ -24,12 +24,8 @@ body.dark-theme {
     --post-color: #252235;
 }
 
-.post-details {
+.hidden {
     display: none;
-}
-
-.show-more {
-    display: block;
 }
 
 
@@ -55,17 +51,13 @@ img, video {
 }
 
 header {
+    font-weight: bolder;
+    font-size: x-large;
     display: flex;
     justify-content: space-between;
     padding: 0.8rem;
 }
-header a {
-    align-self: center;
-    justify-self: center;
-}
-header button {
-    justify-self: right;
-}
+
 
 
 main {
