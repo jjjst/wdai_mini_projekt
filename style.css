@@ -15,6 +15,14 @@
     --post-color: #D5B942;
 }
 
+body.dark-theme {
+    --bg-color: #303B5C;
+    --main-color: #2D2B3F;
+    --nav-color: #303046;
+    --text-color: #EDFBC1;
+    --accent-color: #3A3E44;
+    --post-color: #252235;
+}
 
 body {
     display: flex;
@@ -35,8 +43,15 @@ img, video {
 
 header {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     padding: 0.8rem;
+}
+header a {
+    align-self: center;
+    justify-self: center;
+}
+header button {
+    justify-self: right;
 }
 
 
@@ -140,14 +155,17 @@ input, select, textarea {
 }
 
 button {
-    background-color: var(--accent-color);
+    color: inherit;
+    background-color: var(--bg-color);
     padding: 0.5rem;
     border: none;
     cursor: pointer;
 }
 
+
+
 button:hover {
-    background-color: var(--bg-color);
+    background-color: var(--nav-color);
 }
 
 h1, h2, h3 {
