@@ -43,8 +43,15 @@ img, video {
 
 header {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     padding: 0.8rem;
+}
+header a {
+    align-self: center;
+    justify-self: center;
+}
+header button {
+    justify-self: right;
 }
 
 
