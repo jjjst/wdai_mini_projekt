@@ -1,3 +1,5 @@
+// zmiana motywu
+
 const themeButton = document.getElementById('theme-toggle');
 
 checkTheme();
@@ -25,6 +27,8 @@ function changeTheme() {
     }
 }
 
+
+//  przycisk 'Czytaj dalej'
 
 const posts = document.querySelectorAll('.post');
 
