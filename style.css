@@ -194,7 +194,7 @@ footer p {
 
 
 @media (max-width: 600px) {
-    .post, form {
+    .post, form, article {
         padding: 8px;
         width: 100%;
     }
