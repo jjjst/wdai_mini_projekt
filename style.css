@@ -193,8 +193,9 @@ footer p {
 }
 
 
-@media only screen and (max-width: 600px) {
+@media (max-width: 600px) {
     header, main, article {
+        background-color: #0c0f0a;
         width: 100%;
         padding: 5px;
     }
