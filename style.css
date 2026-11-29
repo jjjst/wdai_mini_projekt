@@ -106,6 +106,7 @@ a {
     margin: 0 auto 2rem;
     background-color: var(--post-color);
     padding: clamp(10px, 2rem, 3rem);
+    border-radius: 8px;
 }
 
 
@@ -205,6 +206,6 @@ video {
         margin: 10px;
     }
     main {
-        padding: 10px;
+        padding: 7px;
     }
 }
