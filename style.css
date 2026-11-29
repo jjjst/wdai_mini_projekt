@@ -103,7 +103,7 @@ a {
 
 .post {
     max-width: 90%;
-    margin: 0 auto 2rem;
+    margin: 2rem auto;
     background-color: var(--post-color);
     padding: clamp(10px, 2rem, 3rem);
     border-radius: 8px;
@@ -203,7 +203,7 @@ video {
         padding: 10px;   
         max-width: none;
         width: 100%;
-        
+        margin: 8px auto;
     }
     main {
         padding: 7px;
