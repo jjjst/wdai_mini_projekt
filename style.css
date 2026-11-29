@@ -192,3 +192,9 @@ footer p {
     margin-bottom: 0;
 }
 
+
+@media only screen and (max-width: 950px) {
+    header, main, article {
+        padding: 5px;
+    }
+}
