@@ -162,8 +162,9 @@ input, select, textarea {
 input:user-invalid, textarea:user-invalid {
     padding: 0.5rem;
     border-radius: 4px;
-    border: 1px solid;
+    border: 2px solid;
     border-color: red;
+    background-color: rgb(255, 192, 192);
     font: inherit;
 
 }
