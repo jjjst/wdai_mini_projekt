@@ -159,6 +159,15 @@ input, select, textarea {
 
 }
 
+input:invalid, textarea:invalid {
+    padding: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid;
+    border-color: red;
+    font: inherit;
+
+}
+
 button {
     color: inherit;
     background-color: var(--bg-color);
