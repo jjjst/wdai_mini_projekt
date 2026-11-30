@@ -159,7 +159,7 @@ input, select, textarea {
 
 }
 
-input:invalid, textarea:invalid {
+input:invalid, textarea:user-invalid {
     padding: 0.5rem;
     border-radius: 4px;
     border: 1px solid;
