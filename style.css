@@ -207,6 +207,10 @@ video {
     border-radius: 8px;
 }
 
+.selected {
+    background-color: var(--main-color);
+}
+
 @media (max-width: 600px) {
     .post, form {
         padding: 10px;   
