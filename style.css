@@ -204,11 +204,12 @@ footer p {
 
 
 video {
-    border-radius: 8px;
+    border-radius: 4px;
 }
 
 .selected {
     background-color: var(--main-color);
+    border-radius: 8px;
 }
 
 @media (max-width: 600px) {
